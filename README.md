@@ -35,6 +35,7 @@ steve or 󠀠any
 <hr />
 
 <p align="center"><sub>Pony Town · Nominations <a 
+
                                                 
-<img width="392" height="19" alt="image" src="https://github.com/user-attachments/assets/5a2b13a2-95e3-4143-959d-eca8dfabf41a" />
+<p align="center"><img width="392" height="19" alt="image" src="https://github.com/user-attachments/assets/5a2b13a2-95e3-4143-959d-eca8dfabf41a" />
 
