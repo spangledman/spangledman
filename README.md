@@ -34,4 +34,6 @@ steve or 󠀠any
  .𓏻 ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎  ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ spangled man ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎‎‎‎‎.𓏻    
 <hr />
 
-<p align="center"><sub>this shit · took me so long <a 
+<p align="center"><sub>Pony Town · Nominations <a 
+<img width="392" height="19" alt="image" src="https://github.com/user-attachments/assets/5a2b13a2-95e3-4143-959d-eca8dfabf41a" />
+
