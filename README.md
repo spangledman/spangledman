@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>Star-Spangled  · Man</sub></p>
-steve or 󠀠any
+steve/rogers or 󠀠any
 <h2>.</h2>
 <p>be warned im a very anxious person</p>
 <p><strong>.</strong></p>
@@ -23,7 +23,7 @@ steve or 󠀠any
 
 
 
-<td width="34%" valign="top"><h3>me</h3><p>refer to me as steve or rogers · or any name you come up with that i approve</p></td>
+<td width="34%" valign="top"><h3>me</h3><p>refer to me as steve/rogers · or any name you come up with that i approve</p></td>
 
 <td width="34%" valign="top"><h3>info</h3><p>bigender · he/him preferred · use any but they/them</p></td>
 </tr>
