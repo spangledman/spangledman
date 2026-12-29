@@ -6,8 +6,7 @@
 <p><sub>Star-Spangled  · Man</sub></p>
 steve/rogers or 󠀠any
 <h2>.</h2>
-<p>be warned im a very anxious person 
-i'm a steve rogers kin and coping-link</p>
+<p>be warned im a very anxious person / i'm a steve rogers kin and coping-link</p>
 <p><strong>.</strong></p>
 <td width="37%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/272678803?s=400&u=0de580e4008578beb6541be7489ca01a75d85e02&v=4" width="180" alt="The me GitHub avatar" />
